@@ -1,7 +1,4 @@
 # 🎮 Number Guessing Game
-
-My first Python beginner project!
-
 ## About
 A simple number guessing game developed using Python.
 
