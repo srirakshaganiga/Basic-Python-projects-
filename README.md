@@ -1,4 +1,4 @@
-# 🎮 Number Guessing Game
+# Number Guessing Game
 ## About
 A simple number guessing game developed using Python.
 
@@ -10,16 +10,23 @@ The computer randomly selects a number between 1 and 100, and the player tries t
 - Helpful guessing hints
 - Counts the number of attempts
 
-## Technologies Used
-- Python
-- Random Module
-
-## Concepts Learned
-- Variables
-- If-Else Conditions
-- While Loops
-- User Input
-- Random Module
+# Python Mini Project: Student Marks Calculator
+Project type: Beginner Mini Project
+Programming Language: Python
+**Concept:** Python Operators
+Difficulty: Beginner
+Interface: Console-based application
+# 1. Project Features
+The application will allow users to:
+1. Enter student details.
+2. Enter marks for five subjects.
+3. Calculate total marks.
+4. Calculate average marks.
+5. Calculate percentage.
+6. Calculate grades.
+7. Check pass or fail.
+8. Display a complete marksheet.
+9. Calculate the highest and lowest subject marks.
 
 ## How to Run
 
@@ -28,7 +35,5 @@ The computer randomly selects a number between 1 and 100, and the player tries t
 3. Open the terminal.
 4. Run:
 
-python number_guessing_game.py
 
-## Author
-Sriraksha
+
