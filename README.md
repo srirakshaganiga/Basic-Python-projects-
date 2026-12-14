@@ -28,12 +28,26 @@ The application will allow users to:
 8. Display a complete marksheet.
 9. Calculate the highest and lowest subject marks.
 
+## Python To-Do List Application
+
+A simple and beginner-friendly To-Do List application developed using Python. This project helps users manage their daily tasks by allowing them to add, view, and delete tasks through a menu-driven interface.
+
+## Features
+
+Add new tasks.
+
+View all tasks.
+
+Delete completed or unwanted tasks.
+
+Simple menu-driven interface.
+
+Easy to use and understand.   
+
 ## How to Run
 
 1. Install Python.
 2. Download the project.
 3. Open the terminal.
 4. Run:
-
-
 
