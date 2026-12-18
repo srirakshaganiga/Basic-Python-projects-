@@ -42,8 +42,11 @@ Delete completed or unwanted tasks.
 
 Simple menu-driven interface.
 
-Easy to use and understand.   
+## Dictionary
+A Python-based dictionary application that allows users to search for words and find their meanings. Users can also add new words, delete existing words, and view all available words. The project uses Python dictionaries to store word-meaning pairs and provides a simple menu-driven interface for easy interaction.
 
+## Technologies Used: Python
+Concepts Used: Dictionaries, Loops, Conditional Statements, User Input, and Dictionary Methods.
 ## How to Run
 
 1. Install Python.
